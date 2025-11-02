@@ -1,0 +1,230 @@
+/* para el h1 */
+h1 {
+
+  /*Tamaño de fuente de 50 pixeles*/
+  font-size: 50px;
+
+  /*Color de fuente azul*/
+  color: blue;
+
+  /* texto centrado */
+  text-align: center;
+
+  /* Separación externa de 40 píxeles a cada lado */
+  margin-bottom: 40px;
+}
+
+/* Centramos el div container */
+.container {
+  
+  /* Texto centrado */
+  text-align: center;
+
+  /* Separación interna de 20 píxeles por cada lado */
+  padding: 20px;
+}
+
+/* Para el input */
+#inputText {
+
+  /* Ancho de 400 pixeles */
+  width: 400px;
+
+  /* Alto de 40 pixeles */
+  height: 40px;
+
+  /* Tamaño de fuente de 18 pixeles */
+  font-size: 18px;
+
+  /*Separación interna de 10 píxeles por cada lado */
+  padding: 10px;
+
+  /* Bordes redondeados de 10 pixeles a cada lado */
+  border-radius: 10px;
+
+  /* Bordes de 2 pixeles, sólido y de color negro */
+  border: 2px solid black;
+
+  /* Separación externa inferior de 20 píxeles */
+  margin-bottom: 20px;
+
+  /* Texto centrado */
+  text-align: center;
+}
+
+/* Efecto al hacer focus en el input */
+#inputText:focus {
+
+  /* Borde de 2 píxeles, sólido y de color violeta */
+  border: 2px solid blueviolet;
+
+  /* Quitamos el outline del navegador por defecto */
+  outline: none;
+
+  /* Efecto sombra */
+  box-shadow: 0 4px 8px rgba(138, 43, 226, 0.3);
+}
+
+/* Input cuando el resultado es exitoso */
+#inputText.success {
+
+  /* Borde de 2 píxeles, sólido y de color verde */
+  border: 2px solid #4caf50;
+
+  /* Efecto sombra verde */
+  box-shadow: 0 4px 8px rgba(76, 175, 80, 0.3);
+}
+
+/* Input cuando hay un error */
+#inputText.error {
+
+  /* Borde de 2 píxeles, sólido y de color rojo */
+  border: 2px solid #f44336;
+
+  /* Efecto sombra roja */
+  box-shadow: 0 4px 8px rgba(244, 67, 54, 0.3);
+}
+
+/* 
+Contenedor con los botones 
+centrado
+con una separación de 20 pixeles entre ellos
+con una separación externa de 30 píxeles en vertical */
+.button_group {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+/* Botones con id compressButton y decompressButton */
+#compressButton,
+#decompressButton {
+
+  /* Bordes redondeados de 10 pixeles a cada lado */
+  border-radius: 10px;
+
+  /* Bordes de 2 pixeles, sólido y de color negro */
+  border: 2px solid black;
+
+  /* Fuente en negrita */
+  font-weight: bold;
+
+  /* Ancho de 180 pixeles */
+  width: 180px;
+
+  /* Alto de 50 pixeles*/
+  height: 50px;
+
+  /* Tamaño de fuente de 18 pixeles */
+  font-size: 18px;
+
+  /* Color de fondo lightgrey */
+  background-color: lightgrey;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Cursor de la mano con el dedo */
+  cursor: pointer;
+
+  /* Transición suave */
+  transition: all 0.3s ease;
+}
+
+/* Cambio de color al pasar el cursor por encima */
+#compressButton:hover,
+#decompressButton:hover {
+
+  /* Color de fondo violeta */
+  background-color: blueviolet;
+
+  /* Color de fuente blanca */
+  color: white;
+
+  /* Bordes de 2 pixeles, sólido y de color violeta */
+  border: 2px solid darkviolet;
+
+  /* Efecto sombra */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Div con id result_container */
+#result_container {
+
+  /* Ancho máximo de 600 pixeles */
+  max-width: 600px;
+
+  /* Centrado por margen automático */
+  margin: 20px auto;
+
+  /* Separación interna de 20 pixeles a cada lado */
+  padding: 20px;
+
+  /* Bordes redondeados de 10 pixeles a cada lado */
+  border-radius: 10px;
+
+  /* Oculto por defecto */
+  display: none;
+}
+
+/* Clase para ocultar el contenedor */
+#result_container.hidden {
+  display: none;
+}
+
+/* Para mostrar el div con el resultado cuando haya un mensaje */
+#result_container.success,
+#result_container.error {
+
+  /* Mostramos el div */
+  display: block;
+}
+
+/* Tipo de mensaje cuando comprime o descomprime (éxito) */
+#result_container.success {
+
+  background-color: #e8f5e9;
+  /* Azul claro */
+  border-left: 5px solid #4caf50;
+  /* Azul */
+  border-right: 5px solid #4caf50;
+  color: #2e7d32;
+}
+
+/* Tipo de mensaje cuando hay un error */
+#result_container.error {
+
+  /* Color de fondo */
+  background-color: #ffebee;
+  /* Rojo claro en los bordes izquierdo y derecho */
+  border-left: 5px solid #f44336;
+  border-right: 5px solid #f44336;
+
+  /* Color de fuente roja oscura */
+  color: #c62828;
+}
+
+/* Para el párrafo con id result */
+#result {
+
+  /* Fuente negrita */
+  font-weight: bold;
+
+  /* Tamaño de fuente de 20 pixeles */
+  font-size: 20px;
+
+  /* Sin margen */
+  margin: 0px;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Permitir salto de línea automático */
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+
+  /* Limitar el ancho máximo del texto */
+  max-width: 100%;
+  white-space: pre-wrap;
+}

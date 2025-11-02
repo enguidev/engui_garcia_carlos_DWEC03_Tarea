@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--Título de la pestaña-->
+    <title>Unidad 3, ejercicio 2 - Carlos Engui García</title>
+
+    <!--Vinculamos el html a una hoja de estilos llamada style.css situada dentro del proyecto-->
+    <link rel="stylesheet" href="style.css" />
+    <!--Vinculamos el archivo script.js externo a este html-->
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!--Contenedor para centrar el contenido-->
+    <div class="container">
+      <!--Creamos un título con el texto "Compresor de Cadenas"-->
+      <h1>Compresor/descompresor de Cadenas</h1>
+
+      <!--Creamos un input de texto con id inputText y placeholder para introducir la cadena-->
+      <input
+        type="text"
+        id="inputText"
+        placeholder="Introduce una cadena de solo letras y espacios"
+      />
+
+      <!--Contenedor de botones-->
+      <div class="button_group">
+        <!--Botón con id compressButton y con el texto "Codificar"-->
+        <button id="compressButton">Codificar</button>
+        <!--Botón con id decompressButton y con el texto "Descodificar"-->
+        <button id="decompressButton">Descodificar</button>
+      </div>
+
+      <div id="result_container">
+        <!--Creamos un párrafo, sin contenido, con id result para mostrar información al usuario por el html desde el JS-->
+        <p id="result"></p>
+      </div>
+    </div>
+  </body>
+</html>

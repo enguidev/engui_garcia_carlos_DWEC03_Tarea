@@ -1,0 +1,40 @@
+/* Para el body */
+body {
+
+  /* Eliminamos márgenes por defecto */
+  margin: 0;
+
+  /* Altura completa de la ventana */
+  height: 100vh;
+
+  /* Usamos Flexbox para centrar */
+  display: flex;
+
+  /* Centramos horizontalmente */
+  justify-content: center;
+
+  /* Centramos verticalmente */
+  align-items: center;
+}
+
+/* Para el párrafo con id countdown */
+#countdown {
+
+  /* Tamaño de fuente de 50 pixeles */
+  font-size: 50px;
+
+  /* texto negrita */
+  font-weight: bold;
+
+  /* Color de fuente crimson */
+  color: crimson;
+
+  /* Separación externa inferior de 20 píxeles */
+  margin-bottom: 20px;
+}
+
+.container {
+  /* Texto centrado */
+  text-align: center;
+
+}

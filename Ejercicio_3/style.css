@@ -1,0 +1,144 @@
+/* para el h1 */
+h1 {
+
+  /*Tamaño de fuente de 50 pixeles*/
+  font-size: 50px;
+
+  /*Color de fuente azul*/
+  color: blue;
+
+  /* texto centrado */
+  text-align: center;
+
+  /* Separación externa de 40 píxeles a cada lado */
+  margin-bottom: 40px;
+}
+
+/* Centramos el div container */
+.container {
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Separación interna de 20 píxeles por cada lado */
+  padding: 20px;
+}
+
+/* Para el párrafo con id clickCount */
+#clickCount {
+
+  /* Tamaño de fuente de 30 pixeles */
+  font-size: 30px;
+
+  /* texto negrita */
+  font-weight: bold;
+
+  /* Separación externa inferior de 20 píxeles */
+  margin-bottom: 20px;
+
+  /* Color de fuente darkslategray */
+  color: darkslategray;
+}
+
+/* Para el botón con id clickButton */
+#clickButton {
+
+  /* Ancho de 180 pixeles */
+  width: 180px;
+
+  /* Alto de 50 pixeles */
+  height: 50px;
+
+  /* Tamaño de fuente de 18 pixeles */
+  font-size: 18px;
+
+  /* texto negrita */
+  font-weight: bold;
+
+  /* Bordes redondeados de 10 pixeles a cada lado */
+  border-radius: 10px;
+
+  /* Bordes de 2 pixeles, sólido y de color negro */
+  border: 2px solid black;
+
+  /* Color de fondo lightgrey */
+  background-color: lightgrey;
+
+  /* Cursor de la mano con el dedo */
+  cursor: pointer;
+
+  /* Transición suave */
+  transition: all 0.3s ease;
+
+  /* En bloque */
+  display: inline-block;
+}
+
+/* Efecto al pasar el cursor por encima */
+#clickButton:hover {
+
+  /* Color de fondo violeta */
+  background-color: blueviolet;
+
+  /* Color de fuente blanca */
+  color: white;
+
+  /* Bordes de 2 pixeles, sólido y de color violeta */
+  border: 2px solid darkviolet;
+
+  /* Efecto sombra */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+}
+
+/* Para el botón con id resetButton */
+#resetButton {
+
+  /* Ancho de 180 pixeles */
+  width: 180px;
+
+  /* Alto de 50 pixeles */
+  height: 50px;
+
+  /* Tamaño de fuente de 18 pixeles */
+  font-size: 18px;
+
+  /* texto negrita */
+  font-weight: bold;
+
+  /* Bordes redondeados de 10 pixeles */
+  border-radius: 10px;
+
+  /* Bordes de 2 pixeles, sólido y de color rojo oscuro */
+  border: 2px solid darkred;
+
+  /* Color de fondo salmon */
+  background-color: salmon;
+
+  /* Cursor de la mano con el dedo */
+  cursor: pointer;
+
+  /* Transición suave */
+  transition: all 0.3s ease;
+
+  /* Separación superior de 10 píxeles */
+  margin-top: 10px;
+
+  /* Separación externa izquierda de 20 píxeles */
+  margin-left: 20px;
+}
+
+/* Efecto al pasar el cursor por encima */
+#resetButton:hover {
+
+  /* Color de fondo rojo */
+  background-color: darkred;
+
+  /* Color de fuente blanca */
+  color: white;
+
+  /* Bordes de 2 pixeles, sólido y de color rojo oscuro */
+  border: 2px solid red;
+
+  /* Efecto sombra */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+}

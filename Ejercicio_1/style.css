@@ -1,0 +1,72 @@
+/* Título con fuente de 45 pixel y color de fuente azul */
+h1 {
+
+  /*Tamaño de fuente de 45 pixeles*/
+  font-size: 45px;
+
+  /*Color de fuente azul*/
+  color: blue;
+
+  text-align: center;
+}
+
+/* Centramos el div container */
+.container {
+  text-align: center;
+}
+
+/* Botón con id openWindow */
+#openWindow {
+
+  /* Bordes redondeados de 10 pixeles en todos ellos */
+  border-radius: 10px;
+
+  /*Bordes de 2 pixeles, sólido y de color black*/
+  border: 2px solid black;
+
+  /* Fuente en negrita */
+  font-weight: bold;
+
+  /* Ancho del botón de 300 pixeles */
+  width: 300px;
+
+  /* Alto del botón de 50 pixeles */
+  height: 50px;
+
+  /* Tamaño de fuente de 20 pixeles */
+  font-size: 20px;
+
+  /* Color de fondo lightgrey */
+  background-color: lightgrey;
+
+  /* Texto interior alineado en el centro */
+  text-align: center;
+}
+
+/* Cambio de color al pasar el cursor por encima */
+#openWindow:hover {
+
+  /* Color de fondo violeta*/
+  background-color: blueviolet;
+
+  /* Color de fuente blanca */
+  color: white;
+
+  /* Bordes redondeado de 2 pixeles, sólido y de color darkviolet */
+  border: 2px solid darkviolet;
+
+  /* Efecto sombra */
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+}
+
+
+
+/* El texto del párrafo con id result con fuente de 30 pixel y negrita */
+#result {
+
+  /* Fuente negrita */
+  font-weight: bold;
+
+  /* Tamaño de fuente de 20 pixeles */
+  font-size: 20px;
+}
